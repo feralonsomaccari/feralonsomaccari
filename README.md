@@ -7,7 +7,7 @@ I'm a Software Engineer and I've been passionate about programming since I was a
 Learn more about me [feralonsomaccari/my-portfolio](https://feralonsomaccari.github.io/my-portfolio). 
 
 ### 🛠 &nbsp;Stack
-
+![Go](https://img.shields.io/badge/Go-%D97757.svg?&logo=go&logoColor=white)&nbsp;
 ![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?&logo=go&logoColor=white)&nbsp;
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)&nbsp;
 ![Typescript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)&nbsp;
