@@ -15,8 +15,6 @@ Learn more about me [feralonsomaccari/my-portfolio](https://feralonsomaccari.git
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)&nbsp;
 ![CSS](https://img.shields.io/badge/CSS-563d7c?&style=flat&logo=css3&logoColor=white)&nbsp;
 
-
-
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logoColor=white)](https://www.linkedin.com/in/feralonsomaccari/)
 
 @feralonsomaccari 🦉
